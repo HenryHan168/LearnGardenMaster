@@ -21,10 +21,21 @@ const projects = [
         githubUrl: "#",
         featured: true,
         category: "健康應用"
+    },
+    {
+        id: 3,
+        title: "LearnWord - 兒童英文學習",
+        description: "專為 3-7 歲兒童設計的英文學習 App，包含 234 個精選單字、17 個學習類別和 30 個實用句型。提供 4 種測驗模式、發音驗證、每日打卡和錯題本功能，讓孩子在遊戲中快樂學習英文。",
+        tags: ["SwiftUI", "iOS開發", "語音識別", "兒童教育", "英語學習", "遊戲化學習"],
+        icon: "fas fa-book-reader",
+        liveUrl: "https://henryhan168.github.io/learnword/",
+        githubUrl: "#",
+        featured: true,
+        category: "教育應用"
     }
     // 未來可以在這裡添加更多項目
     // {
-    //     id: 3,
+    //     id: 4,
     //     title: "新項目名稱",
     //     description: "項目描述...",
     //     tags: ["技術標籤"],

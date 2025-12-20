@@ -187,6 +187,24 @@ projectManager.addProject({
 - **狀態**：精選作品
 - **展示頁面**：[watchHR 官網](https://henryhan168.github.io/watchHRhtml/)
 
+### 3. LearnWord - 兒童英文學習
+- **類型**：教育應用
+- **技術**：SwiftUI, iOS開發, 語音識別, Speech Framework
+- **目標用戶**：3-7 歲兒童
+- **特色**：
+  - 234 個精選單字
+  - 17 個學習類別
+  - 30 個實用句型
+  - 4 種測驗模式（聽音選圖、看圖選字、看字選圖、發音驗證）
+  - Apple 語音識別技術
+  - 每日打卡功能
+  - 錯題本自動收集
+  - 複讀模式加深記憶
+  - VIP 自訂類別功能
+- **價格**：免費版 + VIP 終身版 NT$90
+- **狀態**：精選作品
+- **展示頁面**：[LearnWord 官網](https://henryhan168.github.io/learnword/)
+
 ## 🐛 故障排除
 
 ### 常見問題
