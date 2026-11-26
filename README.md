@@ -205,6 +205,24 @@ projectManager.addProject({
 - **狀態**：精選作品
 - **展示頁面**：[LearnWord 官網](https://henryhan168.github.io/learnword/)
 
+### 已上架、作品集已介紹
+
+下面這些已在 App Store 上架，作品卡的「查看作品」會開到展示頁或 App Store。尚未上架的 App 不放進這頁。
+
+| App | 查看作品 |
+|---|---|
+| LearnNumber 數字學習樂園 | [展示頁](https://henryhan168.github.io/learnNumber-html/new_product_site/) |
+| EasyReader 圖片閱讀 | [App Store](https://apps.apple.com/app/id6789815358) |
+| PicPdf2epub 圖片轉電子書 | [App Store](https://apps.apple.com/app/id6792299618) |
+| PhotoTone | [App Store](https://apps.apple.com/app/id6833991771) |
+| GPSHere 海拔高度 | [App Store](https://apps.apple.com/app/id6756754479) |
+| easyHR 睡眠心率 | [App Store](https://apps.apple.com/app/id6802497480) |
+| 聽見耳鳴 | [App Store](https://apps.apple.com/app/id6802038080) |
+| 簡單記運動 | [App Store](https://apps.apple.com/app/id6762070255) |
+| PassMemo 帳號備忘 | [App Store](https://apps.apple.com/app/id6804719593) |
+| 想唱歌單 | [App Store](https://apps.apple.com/app/id6808842536) |
+| 簡單便利貼 | [App Store](https://apps.apple.com/app/id6760608472) |
+
 ## 🐛 故障排除
 
 ### 常見問題
