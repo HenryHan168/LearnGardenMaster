@@ -50,7 +50,7 @@ const projects = [
         description: "給 iPad 用的漫畫與圖片閱讀器。直接選本機資料夾就能讀，不用轉檔、不用訂閱，還能裁掉多餘留白，閱讀進度會自動記住。",
         tags: ["iPad", "iOS開發", "漫畫", "圖片閱讀"],
         icon: "fas fa-book-open",
-        liveUrl: "https://apps.apple.com/app/id6789815358",
+        liveUrl: "products/easyreader/",
         githubUrl: "#",
         featured: false,
         category: "閱讀應用"
@@ -61,7 +61,7 @@ const projects = [
         description: "把相簿、掃描圖或 PDF 做成 EPUB 電子書，適合漫畫和掃描書。可以裁切、依檔名排序，做好後能傳到 Kobo 或 Apple Books。",
         tags: ["iOS開發", "EPUB", "PDF", "漫畫"],
         icon: "fas fa-book",
-        liveUrl: "https://apps.apple.com/app/id6792299618",
+        liveUrl: "products/pic2epub/",
         githubUrl: "#",
         featured: false,
         category: "工具應用"
@@ -72,7 +72,7 @@ const projects = [
         description: "拍照前先選好色調。畫面上看到的味道，就是存進相簿的那一張。有清透、鮮豔、冷調、電影、底片，暗處自拍也能用螢幕補光。",
         tags: ["iOS開發", "相機", "色調", "攝影"],
         icon: "fas fa-camera",
-        liveUrl: "https://apps.apple.com/app/id6833991771",
+        liveUrl: "products/phototone/",
         githubUrl: "#",
         featured: false,
         category: "攝影應用"
@@ -83,7 +83,7 @@ const projects = [
         description: "即時顯示你所在位置的海拔高度。適合登山和戶外活動，想知道自己現在有多高時，打開就能看。",
         tags: ["iOS開發", "GPS", "海拔", "戶外"],
         icon: "fas fa-mountain",
-        liveUrl: "https://apps.apple.com/app/id6756754479",
+        liveUrl: "products/gpshere/",
         githubUrl: "#",
         featured: false,
         category: "工具應用"
@@ -94,7 +94,7 @@ const projects = [
         description: "給家人和日常用的 Apple Watch 心率監測，重點是睡覺時也看著。心跳過高或過低，手錶會震、iPhone 也會通知，還能做成 PDF 給家人看。僅供日常參考，不能取代醫生。",
         tags: ["SwiftUI", "Apple Watch", "HealthKit", "睡眠", "心率"],
         icon: "fas fa-bed",
-        liveUrl: "https://apps.apple.com/app/id6802497480",
+        liveUrl: "products/easyhr/",
         githubUrl: "#",
         featured: false,
         category: "健康應用"
@@ -105,7 +105,7 @@ const projects = [
         description: "讓旁邊的人聽見「只有你聽得到」的耳鳴大概是什麼聲音。可先做居家聽力篩檢，再模擬接近的耳鳴聲給家人或醫師聽。這不是醫療診斷。",
         tags: ["iOS開發", "聽力篩檢", "耳鳴模擬"],
         icon: "fas fa-headphones",
-        liveUrl: "https://apps.apple.com/app/id6802038080",
+        liveUrl: "products/eartest/",
         githubUrl: "#",
         featured: false,
         category: "健康應用"
@@ -116,7 +116,7 @@ const projects = [
         description: "為每種運動設定每日目標，再分幾次按按鈕累加。今天看單項進度，日曆用顏色看有沒有達標，資料留在自己的 iPhone。",
         tags: ["iOS開發", "每日目標", "運動紀錄"],
         icon: "fas fa-dumbbell",
-        liveUrl: "https://apps.apple.com/app/id6762070255",
+        liveUrl: "products/workout/",
         githubUrl: "#",
         featured: false,
         category: "健康應用"
@@ -127,7 +127,7 @@ const projects = [
         description: "把學校、遊戲、信箱的帳號密碼記在 iPhone，打開要用 Face ID。資料在自己的手機和 iCloud，開發者看不到你的密碼。",
         tags: ["iOS開發", "Face ID", "iCloud", "帳號備忘"],
         icon: "fas fa-key",
-        liveUrl: "https://apps.apple.com/app/id6804719593",
+        liveUrl: "products/passmemo/",
         githubUrl: "#",
         featured: false,
         category: "工具應用"
@@ -138,7 +138,7 @@ const projects = [
         description: "去 KTV 或坐遊覽車前，先把自己想唱的歌記下來。可以標今晚必唱、對唱和調性，也能把整份歌單匯出或匯入。",
         tags: ["SwiftUI", "iOS開發", "歌單", "KTV"],
         icon: "fas fa-microphone",
-        liveUrl: "https://apps.apple.com/app/id6808842536",
+        liveUrl: "products/xiangchang/",
         githubUrl: "#",
         featured: false,
         category: "生活應用"
@@ -149,7 +149,7 @@ const projects = [
         description: "用便利貼記待辦、購物和重要的事，到時間會提醒。每張可以換顏色，刪掉的還能從歷史找回，資料留在這支手機。",
         tags: ["iOS開發", "便利貼", "提醒", "本機儲存"],
         icon: "fas fa-note-sticky",
-        liveUrl: "https://apps.apple.com/app/id6760608472",
+        liveUrl: "products/easenote/",
         githubUrl: "#",
         featured: false,
         category: "效率應用"
