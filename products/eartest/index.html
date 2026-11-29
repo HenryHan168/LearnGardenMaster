@@ -3,74 +3,196 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>聽見耳鳴 - 讓旁邊的人聽見那種聲音</title>
-    <link rel="stylesheet" href="../assets/style.css">
+    <title>聽見耳鳴 - 把只有你聽得到的聲音放出來</title>
+    <link rel="stylesheet" href="../assets/showcase.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
-<body>
-
-    <header>
-        <nav class="navbar">
-            <div class="logo"><h1>聽見耳鳴</h1></div>
-            <ul class="nav-links">
-                <li><a href="https://henryhan168.github.io/LearnGardenMaster">回到主頁</a></li><li><a href="index.html" class="active">聽見耳鳴首頁</a></li><li><a href="product.html">功能介紹</a></li><li><a href="feedback.html">用戶反饋</a></li><li><a href="privacy.html">隱私政策</a></li>
-            </ul>
-            <div class="hamburger"><i class="fas fa-bars"></i></div>
-        </nav>
-    </header>
-    
-    <main>
-        <section class="hero">
+<body style="--accent:#7c3aed;--accent-dark:#6d28d9;--accent-rgb:124, 58, 237">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon"><i class="fas fa-headphones"></i></div>
+                <span class="logo-text">聽見耳鳴</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">功能特色</a>
+                <a href="#screenshots" class="nav-link">應用畫面</a>
+                <a href="#pricing" class="nav-link">價格</a>
+                <a href="#privacy" class="nav-link">隱私</a>
+                <a href="https://henryhan168.github.io/LearnGardenMaster" class="nav-link">回到官網</a>
+            </div>
+            <div class="nav-toggle" aria-label="選單"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-container">
             <div class="hero-content">
-                <h1>聽見耳鳴</h1>
-                <h2>讓旁邊的人聽見那種聲音</h2>
-                <p>耳鳴只有自己聽得到，很難跟家人或醫師形容。這個 App 可以先做居家聽力篩檢，再模擬比較接近的耳鳴聲。這不是醫療診斷。</p>
-                <div class="app-buttons">
-                    <a href="https://apps.apple.com/app/id6802038080" class="app-btn apple" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> 在 App Store 下載</a>
-                    <a href="product.html" class="app-btn google">看功能介紹</a>
+                <div class="hero-badge"><i class="fab fa-apple"></i><span>讓旁邊的人聽見</span></div>
+                <h1 class="hero-title">把只有你聽得到的聲音放出來</h1>
+                <p class="hero-subtitle">可先做居家聽力篩檢，再模擬比較接近的耳鳴聲，給家人或醫師聽。這不是醫療診斷。</p>
+                <div class="hero-stats"><div class="stat-item"><div class="stat-number">左右耳</div><div class="stat-label">分開篩檢</div></div><div class="stat-item"><div class="stat-number">模擬</div><div class="stat-label">接近的耳鳴聲</div></div><div class="stat-item"><div class="stat-number">本機</div><div class="stat-label">結果不外傳</div></div></div>
+                <div class="hero-buttons">
+                    <a class="btn btn-primary" href="https://apps.apple.com/tw/app/id6802038080" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i>在 App Store 下載</a>
+                    <a class="btn btn-secondary" href="#screenshots"><i class="fas fa-images"></i>看 App 畫面</a>
                 </div>
             </div>
-            <div class="hero-image"><div class="device-mock"><i class="fas fa-headphones"></i></div></div>
-        </section>
-        <section class="features">
-            <h2>核心功能</h2>
-            <div class="feature-cards"><div class="feature-card"><div class="icon"><i class="fas fa-assistive-listening-systems"></i></div><h3>左右耳分開篩</h3><p>居家聽力篩檢，看哪些頻率比較弱。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-wave-square"></i></div><h3>依聽力圖模擬</h3><p>用較弱的頻率模擬一組接近的耳鳴聲，可調到 20 kHz。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-sliders-h"></i></div><h3>不像可以再對</h3><p>蟬鳴、嗡嗡、沙沙、轟轟或脈搏聲，可以自己慢慢調。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-user-friends"></i></div><h3>給家人聽</h3><p>讓旁邊的人聽見「只有你聽得到」的聲音大概是什麼樣子。</p></div></div>
-        </section>
-        <section class="app-preview"><h2>你可以做什麼</h2><div class="preview-gallery"><div class="preview-tile"><i class="fas fa-assistive-listening-systems"></i><h3>左右耳分開篩</h3><p>居家聽力篩檢，看哪些頻率比較弱。</p></div>
-<div class="preview-tile"><i class="fas fa-wave-square"></i><h3>依聽力圖模擬</h3><p>用較弱的頻率模擬一組接近的耳鳴聲，可調到 20 kHz。</p></div>
-<div class="preview-tile"><i class="fas fa-sliders-h"></i><h3>不像可以再對</h3><p>蟬鳴、嗡嗡、沙沙、轟轟或脈搏聲，可以自己慢慢調。</p></div>
-<div class="preview-tile"><i class="fas fa-user-friends"></i><h3>給家人聽</h3><p>讓旁邊的人聽見「只有你聽得到」的聲音大概是什麼樣子。</p></div></div></section>
-        <section class="support-row">
-            <a href="https://henryhan168.github.io/LearnGardenMaster/support.html">支持我們</a>
-        </section>
-    </main>
-    
-    <footer>
-        <div class="footer-content">
-            <div class="footer-logo">
-                <h2>聽見耳鳴</h2>
-                <p>© 2026 聽見耳鳴</p>
-            </div>
-            <div class="footer-links">
-                <h3>快速連結</h3>
-                <ul>
-                    <li><a href="https://henryhan168.github.io/LearnGardenMaster">回到主頁</a></li>
-                    <li><a href="index.html">聽見耳鳴首頁</a></li>
-                    <li><a href="product.html">功能介紹</a></li>
-                    <li><a href="feedback.html">用戶反饋</a></li>
-                    <li><a href="privacy.html">隱私政策</a></li>
-                </ul>
-            </div>
-            <div class="footer-contact">
-                <h3>聯絡我們</h3>
-                <p><i class="fas fa-envelope"></i> <a href="mailto:sphere889889@gmail.com">sphere889889@gmail.com</a></p>
-                <p><a href="https://henryhan168.github.io/LearnGardenMaster/support.html">支持我們</a></p>
+            <div class="hero-visual">
+                <div class="watch-showcase">
+                    <div class="phone-device"><div class="watch-screen active"><img src="shots/1.jpg" alt="聽見耳鳴 畫面 1" class="screen-image"></div><div class="watch-screen"><img src="shots/2.jpg" alt="聽見耳鳴 畫面 2" class="screen-image"></div><div class="watch-screen"><img src="shots/3.jpg" alt="聽見耳鳴 畫面 3" class="screen-image"></div><div class="watch-screen"><img src="shots/4.jpg" alt="聽見耳鳴 畫面 4" class="screen-image"></div><div class="watch-screen"><img src="shots/5.jpg" alt="聽見耳鳴 畫面 5" class="screen-image"></div></div>
+                    <div class="screen-indicators"><button class="indicator active" type="button" aria-label="畫面 1"></button><button class="indicator" type="button" aria-label="畫面 2"></button><button class="indicator" type="button" aria-label="畫面 3"></button><button class="indicator" type="button" aria-label="畫面 4"></button><button class="indicator" type="button" aria-label="畫面 5"></button></div>
+                </div>
             </div>
         </div>
+    </section>
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">為什麼用 聽見耳鳴</h2>
+                <p class="section-subtitle">可先做居家聽力篩檢，再模擬比較接近的耳鳴聲，給家人或醫師聽。這不是醫療診斷。</p>
+            </div>
+            <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-assistive-listening-systems"></i></div>
+                <h3 class="feature-title">左右耳分開篩</h3>
+                <p class="feature-description">居家聽力篩檢，看哪些頻率比較弱。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-wave-square"></i></div>
+                <h3 class="feature-title">依聽力圖模擬</h3>
+                <p class="feature-description">用較弱的頻率模擬一組接近的耳鳴聲。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-sliders-h"></i></div>
+                <h3 class="feature-title">不像可以再對</h3>
+                <p class="feature-description">蟬鳴、嗡嗡、沙沙、轟轟或脈搏聲，可以自己慢慢調。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-user-friends"></i></div>
+                <h3 class="feature-title">給家人聽</h3>
+                <p class="feature-description">讓旁邊的人聽見那種聲音大概是什麼樣子。</p>
+            </div></div>
+        </div>
+    </section>
+    <section id="screenshots" class="screenshots">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">App Store 上的畫面</h2>
+                <p class="section-subtitle">下面這些是上架時的真實畫面。</p>
+            </div>
+            <div class="screenshots-grid">
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/1.jpg" alt="左右耳分開篩" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>左右耳分開篩</h4><p>居家聽力篩檢，看哪些頻率比較弱。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/2.jpg" alt="依聽力圖模擬" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>依聽力圖模擬</h4><p>用較弱的頻率模擬一組接近的耳鳴聲。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/3.jpg" alt="不像可以再對" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>不像可以再對</h4><p>蟬鳴、嗡嗡、沙沙、轟轟或脈搏聲，可以自己慢慢調。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/4.jpg" alt="給家人聽" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>給家人聽</h4><p>讓旁邊的人聽見那種聲音大概是什麼樣子。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/5.jpg" alt="聽見耳鳴 畫面" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>聽見耳鳴 畫面</h4><p>App Store 上架畫面</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/6.jpg" alt="聽見耳鳴 畫面" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>聽見耳鳴 畫面</h4><p>App Store 上架畫面</p></div>
+                </div>
+            </div></div>
+        </div>
+    </section>
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">價格</h2>
+                <p class="section-subtitle">一次買斷。不能取代醫師的聽力檢查。</p>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <div class="pricing-badge"><i class="fas fa-headphones"></i><span>聽見耳鳴</span></div>
+                    <h3 class="pricing-title">聽見耳鳴</h3>
+                    <div class="price">
+                        <span class="amount">NT$90</span>
+                        <span class="period">一次買斷</span>
+                    </div>
+                    <p class="pricing-description">一次買斷。不能取代醫師的聽力檢查。</p>
+                </div>
+                <div class="pricing-features"><div class="feature-item"><i class="fas fa-check"></i><span>左右耳分開篩</span></div><div class="feature-item"><i class="fas fa-check"></i><span>依聽力圖模擬</span></div><div class="feature-item"><i class="fas fa-check"></i><span>不像可以再對</span></div><div class="feature-item"><i class="fas fa-check"></i><span>給家人聽</span></div></div>
+                <div class="pricing-cta">
+                    <a class="btn btn-primary btn-large" href="https://apps.apple.com/tw/app/id6802038080" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i>在 App Store 下載</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="privacy" class="privacy">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">隱私</h2>
+                <p class="section-subtitle">資料怎麼放，這裡先說清楚。</p>
+            </div>
+            <div class="privacy-grid">
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-headphones"></i></div>
+                <h3>在這台裝置上測</h3>
+                <p>篩檢和模擬都在手機上進行。</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-user-secret"></i></div>
+                <h3>不上傳聽力結果</h3>
+                <p>不把結果傳到開發者的伺服器。</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-info-circle"></i></div>
+                <h3>不是醫療診斷</h3>
+                <p>不能拿來取代醫師檢查。</p>
+            </div></div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo"><i class="fas fa-headphones"></i><span>聽見耳鳴</span></div>
+                    <p>可先做居家聽力篩檢，再模擬比較接近的耳鳴聲，給家人或醫師聽。這不是醫療診斷。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>產品</h4>
+                    <a href="#features">功能特色</a>
+                    <a href="#screenshots">應用畫面</a>
+                    <a href="#pricing">價格</a>
+                </div>
+                <div class="footer-section">
+                    <h4>其他</h4>
+                    <a href="#privacy">隱私</a>
+                    <a href="feedback.html">用戶反饋</a>
+                    <a href="https://henryhan168.github.io/LearnGardenMaster">回到官網</a>
+                </div>
+                <div class="footer-section">
+                    <h4>下載</h4>
+                    <a class="download-link" href="https://apps.apple.com/tw/app/id6802038080" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> App Store</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>© 2026 聽見耳鳴</p></div>
+        </div>
     </footer>
-    <script src="../assets/script.js"></script>
-    </body></html>
+    <script src="../assets/showcase.js"></script>
+</body>
+</html>

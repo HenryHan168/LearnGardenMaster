@@ -4,73 +4,195 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>簡單記運動 - 每種運動各自有今日目標</title>
-    <link rel="stylesheet" href="../assets/style.css">
+    <link rel="stylesheet" href="../assets/showcase.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
-<body>
-
-    <header>
-        <nav class="navbar">
-            <div class="logo"><h1>簡單記運動</h1></div>
-            <ul class="nav-links">
-                <li><a href="https://henryhan168.github.io/LearnGardenMaster">回到主頁</a></li><li><a href="index.html" class="active">簡單記運動首頁</a></li><li><a href="product.html">功能介紹</a></li><li><a href="feedback.html">用戶反饋</a></li><li><a href="privacy.html">隱私政策</a></li>
-            </ul>
-            <div class="hamburger"><i class="fas fa-bars"></i></div>
-        </nav>
-    </header>
-    
-    <main>
-        <section class="hero">
+<body style="--accent:#ea580c;--accent-dark:#c2410c;--accent-rgb:234, 88, 12">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon"><i class="fas fa-dumbbell"></i></div>
+                <span class="logo-text">簡單記運動</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">功能特色</a>
+                <a href="#screenshots" class="nav-link">應用畫面</a>
+                <a href="#pricing" class="nav-link">價格</a>
+                <a href="#privacy" class="nav-link">隱私</a>
+                <a href="https://henryhan168.github.io/LearnGardenMaster" class="nav-link">回到官網</a>
+            </div>
+            <div class="nav-toggle" aria-label="選單"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-container">
             <div class="hero-content">
-                <h1>簡單記運動</h1>
-                <h2>每種運動各自有今日目標</h2>
-                <p>不必一次做完。今天用按鈕分幾次累加，日曆用顏色看整體有沒有達標。資料留在自己的 iPhone。</p>
-                <div class="app-buttons">
-                    <a href="https://apps.apple.com/app/id6762070255" class="app-btn apple" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> 在 App Store 下載</a>
-                    <a href="product.html" class="app-btn google">看功能介紹</a>
+                <div class="hero-badge"><i class="fab fa-apple"></i><span>每日運動目標</span></div>
+                <h1 class="hero-title">每種運動各自有今日目標</h1>
+                <p class="hero-subtitle">不必一次做完。今天用按鈕分幾次累加，日曆用顏色看整體有沒有達標。資料留在自己的 iPhone。</p>
+                <div class="hero-stats"><div class="stat-item"><div class="stat-number">分次</div><div class="stat-label">不用一次做完</div></div><div class="stat-item"><div class="stat-number">日曆</div><div class="stat-label">顏色看達標</div></div><div class="stat-item"><div class="stat-number">本機</div><div class="stat-label">不用帳號</div></div></div>
+                <div class="hero-buttons">
+                    <a class="btn btn-primary" href="https://apps.apple.com/tw/app/id6762070255" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i>在 App Store 下載</a>
+                    <a class="btn btn-secondary" href="#screenshots"><i class="fas fa-images"></i>看 App 畫面</a>
                 </div>
             </div>
-            <div class="hero-image"><div class="device-mock"><i class="fas fa-dumbbell"></i></div></div>
-        </section>
-        <section class="features">
-            <h2>核心功能</h2>
-            <div class="feature-cards"><div class="feature-card"><div class="icon"><i class="fas fa-bullseye"></i></div><h3>每項各自目標</h3><p>走路、伏地挺身或其他運動，可以各設每天要做幾次。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-plus-circle"></i></div><h3>分次按完</h3><p>用 +5、+10 這類按鈕累加，不用一次做完。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-calendar-check"></i></div><h3>日曆看達標</h3><p>用顏色快速看今天整體完成得怎樣。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-walking"></i></div><h3>可選健康步數</h3><p>若開啟，可把「健康」裡的步數一起算進平均。</p></div></div>
-        </section>
-        <section class="app-preview"><h2>你可以做什麼</h2><div class="preview-gallery"><div class="preview-tile"><i class="fas fa-bullseye"></i><h3>每項各自目標</h3><p>走路、伏地挺身或其他運動，可以各設每天要做幾次。</p></div>
-<div class="preview-tile"><i class="fas fa-plus-circle"></i><h3>分次按完</h3><p>用 +5、+10 這類按鈕累加，不用一次做完。</p></div>
-<div class="preview-tile"><i class="fas fa-calendar-check"></i><h3>日曆看達標</h3><p>用顏色快速看今天整體完成得怎樣。</p></div>
-<div class="preview-tile"><i class="fas fa-walking"></i><h3>可選健康步數</h3><p>若開啟，可把「健康」裡的步數一起算進平均。</p></div></div></section>
-        <section class="support-row">
-            <a href="https://henryhan168.github.io/LearnGardenMaster/support.html">支持我們</a>
-        </section>
-    </main>
-    
-    <footer>
-        <div class="footer-content">
-            <div class="footer-logo">
-                <h2>簡單記運動</h2>
-                <p>© 2026 簡單記運動</p>
-            </div>
-            <div class="footer-links">
-                <h3>快速連結</h3>
-                <ul>
-                    <li><a href="https://henryhan168.github.io/LearnGardenMaster">回到主頁</a></li>
-                    <li><a href="index.html">簡單記運動首頁</a></li>
-                    <li><a href="product.html">功能介紹</a></li>
-                    <li><a href="feedback.html">用戶反饋</a></li>
-                    <li><a href="privacy.html">隱私政策</a></li>
-                </ul>
-            </div>
-            <div class="footer-contact">
-                <h3>聯絡我們</h3>
-                <p><i class="fas fa-envelope"></i> <a href="mailto:sphere889889@gmail.com">sphere889889@gmail.com</a></p>
-                <p><a href="https://henryhan168.github.io/LearnGardenMaster/support.html">支持我們</a></p>
+            <div class="hero-visual">
+                <div class="watch-showcase">
+                    <div class="phone-device"><div class="watch-screen active"><img src="shots/1.jpg" alt="簡單記運動 畫面 1" class="screen-image"></div><div class="watch-screen"><img src="shots/2.jpg" alt="簡單記運動 畫面 2" class="screen-image"></div><div class="watch-screen"><img src="shots/3.jpg" alt="簡單記運動 畫面 3" class="screen-image"></div><div class="watch-screen"><img src="shots/4.jpg" alt="簡單記運動 畫面 4" class="screen-image"></div><div class="watch-screen"><img src="shots/5.jpg" alt="簡單記運動 畫面 5" class="screen-image"></div></div>
+                    <div class="screen-indicators"><button class="indicator active" type="button" aria-label="畫面 1"></button><button class="indicator" type="button" aria-label="畫面 2"></button><button class="indicator" type="button" aria-label="畫面 3"></button><button class="indicator" type="button" aria-label="畫面 4"></button><button class="indicator" type="button" aria-label="畫面 5"></button></div>
+                </div>
             </div>
         </div>
+    </section>
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">為什麼用 簡單記運動</h2>
+                <p class="section-subtitle">不必一次做完。今天用按鈕分幾次累加，日曆用顏色看整體有沒有達標。資料留在自己的 iPhone。</p>
+            </div>
+            <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-bullseye"></i></div>
+                <h3 class="feature-title">每項各自目標</h3>
+                <p class="feature-description">每一種運動可以各設每天要做幾次。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-plus-circle"></i></div>
+                <h3 class="feature-title">分次按完</h3>
+                <p class="feature-description">用快速按鈕累加，不用一次做完。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-calendar-check"></i></div>
+                <h3 class="feature-title">日曆看達標</h3>
+                <p class="feature-description">用顏色回看哪些天有完成。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-walking"></i></div>
+                <h3 class="feature-title">可選健康步數</h3>
+                <p class="feature-description">若開啟，可把「健康」裡的步數一起算進去。</p>
+            </div></div>
+        </div>
+    </section>
+    <section id="screenshots" class="screenshots">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">App Store 上的畫面</h2>
+                <p class="section-subtitle">下面這些是上架時的真實畫面。</p>
+            </div>
+            <div class="screenshots-grid">
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/1.jpg" alt="每項各自目標" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>每項各自目標</h4><p>每一種運動可以各設每天要做幾次。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/2.jpg" alt="分次按完" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>分次按完</h4><p>用快速按鈕累加，不用一次做完。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/3.jpg" alt="日曆看達標" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>日曆看達標</h4><p>用顏色回看哪些天有完成。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/4.jpg" alt="可選健康步數" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>可選健康步數</h4><p>若開啟，可把「健康」裡的步數一起算進去。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/5.jpg" alt="簡單記運動 畫面" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>簡單記運動 畫面</h4><p>App Store 上架畫面</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/6.jpg" alt="簡單記運動 畫面" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>簡單記運動 畫面</h4><p>App Store 上架畫面</p></div>
+                </div>
+            </div></div>
+        </div>
+    </section>
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">價格</h2>
+                <p class="section-subtitle">一次買斷，不用註冊帳號。</p>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <div class="pricing-badge"><i class="fas fa-dumbbell"></i><span>簡單記運動</span></div>
+                    <h3 class="pricing-title">簡單記運動</h3>
+                    <div class="price">
+                        <span class="amount">NT$30</span>
+                        <span class="period">一次買斷</span>
+                    </div>
+                    <p class="pricing-description">一次買斷，不用註冊帳號。</p>
+                </div>
+                <div class="pricing-features"><div class="feature-item"><i class="fas fa-check"></i><span>每項各自目標</span></div><div class="feature-item"><i class="fas fa-check"></i><span>分次按完</span></div><div class="feature-item"><i class="fas fa-check"></i><span>日曆看達標</span></div><div class="feature-item"><i class="fas fa-check"></i><span>可選健康步數</span></div></div>
+                <div class="pricing-cta">
+                    <a class="btn btn-primary btn-large" href="https://apps.apple.com/tw/app/id6762070255" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i>在 App Store 下載</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="privacy" class="privacy">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">隱私</h2>
+                <p class="section-subtitle">資料怎麼放，這裡先說清楚。</p>
+            </div>
+            <div class="privacy-grid">
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h3>紀錄在這支手機</h3>
+                <p>目標和完成次數存在 iPhone。</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-walking"></i></div>
+                <h3>步數要你同意</h3>
+                <p>只有你開啟時，才讀取「健康」的步數。</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-user-secret"></i></div>
+                <h3>不上傳成績</h3>
+                <p>不把紀錄傳到開發者的伺服器。</p>
+            </div></div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo"><i class="fas fa-dumbbell"></i><span>簡單記運動</span></div>
+                    <p>不必一次做完。今天用按鈕分幾次累加，日曆用顏色看整體有沒有達標。資料留在自己的 iPhone。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>產品</h4>
+                    <a href="#features">功能特色</a>
+                    <a href="#screenshots">應用畫面</a>
+                    <a href="#pricing">價格</a>
+                </div>
+                <div class="footer-section">
+                    <h4>其他</h4>
+                    <a href="#privacy">隱私</a>
+                    <a href="feedback.html">用戶反饋</a>
+                    <a href="https://henryhan168.github.io/LearnGardenMaster">回到官網</a>
+                </div>
+                <div class="footer-section">
+                    <h4>下載</h4>
+                    <a class="download-link" href="https://apps.apple.com/tw/app/id6762070255" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> App Store</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>© 2026 簡單記運動</p></div>
+        </div>
     </footer>
-    <script src="../assets/script.js"></script>
-    </body></html>
+    <script src="../assets/showcase.js"></script>
+</body>
+</html>

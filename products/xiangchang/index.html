@@ -4,72 +4,189 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>想唱歌單 - 出門前先把自己的歌記好</title>
-    <link rel="stylesheet" href="../assets/style.css">
+    <link rel="stylesheet" href="../assets/showcase.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
-<body>
-
-    <header>
-        <nav class="navbar">
-            <div class="logo"><h1>想唱歌單</h1></div>
-            <ul class="nav-links">
-                <li><a href="https://henryhan168.github.io/LearnGardenMaster">回到主頁</a></li><li><a href="index.html" class="active">想唱歌單首頁</a></li><li><a href="product.html">功能介紹</a></li><li><a href="feedback.html">用戶反饋</a></li><li><a href="privacy.html">隱私政策</a></li>
-            </ul>
-            <div class="hamburger"><i class="fas fa-bars"></i></div>
-        </nav>
-    </header>
-    
-    <main>
-        <section class="hero">
+<body style="--accent:#db2777;--accent-dark:#be185d;--accent-rgb:219, 39, 119">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon"><i class="fas fa-microphone"></i></div>
+                <span class="logo-text">想唱歌單</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">功能特色</a>
+                <a href="#screenshots" class="nav-link">應用畫面</a>
+                <a href="#pricing" class="nav-link">價格</a>
+                <a href="#privacy" class="nav-link">隱私</a>
+                <a href="https://henryhan168.github.io/LearnGardenMaster" class="nav-link">回到官網</a>
+            </div>
+            <div class="nav-toggle" aria-label="選單"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-container">
             <div class="hero-content">
-                <h1>想唱歌單</h1>
-                <h2>出門前先把自己的歌記好</h2>
-                <p>去 KTV 或坐遊覽車時，打開就能翻自己的歌單。可以標今晚必唱、對唱和調性，也能整份匯出或匯入。</p>
-                <div class="app-buttons">
-                    <a href="https://apps.apple.com/app/id6808842536" class="app-btn apple" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> 在 App Store 下載</a>
-                    <a href="product.html" class="app-btn google">看功能介紹</a>
+                <div class="hero-badge"><i class="fab fa-apple"></i><span>自己的歌單</span></div>
+                <h1 class="hero-title">出門前先把自己的歌記好</h1>
+                <p class="hero-subtitle">去 KTV 或坐遊覽車時，打開就能翻自己的歌單。可以標今晚必唱、對唱和調性，也能整份匯出或匯入。</p>
+                <div class="hero-stats"><div class="stat-item"><div class="stat-number">歌單</div><div class="stat-label">自己的想唱清單</div></div><div class="stat-item"><div class="stat-number">對唱</div><div class="stat-label">可以單獨篩</div></div><div class="stat-item"><div class="stat-number">匯出</div><div class="stat-label">整份帶走</div></div></div>
+                <div class="hero-buttons">
+                    <a class="btn btn-primary" href="https://apps.apple.com/tw/app/id6808842536" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i>在 App Store 下載</a>
+                    <a class="btn btn-secondary" href="#screenshots"><i class="fas fa-images"></i>看 App 畫面</a>
                 </div>
             </div>
-            <div class="hero-image"><img src="images/1.png" alt="想唱歌單 畫面"></div>
-        </section>
-        <section class="features">
-            <h2>核心功能</h2>
-            <div class="feature-cards"><div class="feature-card"><div class="icon"><i class="fas fa-music"></i></div><h3>記下每一首</h3><p>歌名、歌手、語言、要唱的 Key、備註。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-user-friends"></i></div><h3>對唱也能標</h3><p>可選獨唱或男女對唱，首頁可以只看對唱。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-list-ol"></i></div><h3>店家編號自己填</h3><p>錢櫃、好樂迪、音緣編號到店後自己填，App 不連網抓曲庫。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-file-export"></i></div><h3>整份帶走</h3><p>歌單可以匯出，也可以再匯入。</p></div></div>
-        </section>
-        <section class="app-preview"><h2>應用畫面</h2><div class="preview-gallery"><img src="images/1.png" alt="想唱歌單 畫面 1">
-<img src="images/2.png" alt="想唱歌單 畫面 2">
-<img src="images/3.png" alt="想唱歌單 畫面 3"></div></section>
-        <section class="support-row">
-            <a href="https://henryhan168.github.io/LearnGardenMaster/support.html">支持我們</a>
-        </section>
-    </main>
-    
-    <footer>
-        <div class="footer-content">
-            <div class="footer-logo">
-                <h2>想唱歌單</h2>
-                <p>© 2026 想唱歌單</p>
-            </div>
-            <div class="footer-links">
-                <h3>快速連結</h3>
-                <ul>
-                    <li><a href="https://henryhan168.github.io/LearnGardenMaster">回到主頁</a></li>
-                    <li><a href="index.html">想唱歌單首頁</a></li>
-                    <li><a href="product.html">功能介紹</a></li>
-                    <li><a href="feedback.html">用戶反饋</a></li>
-                    <li><a href="privacy.html">隱私政策</a></li>
-                </ul>
-            </div>
-            <div class="footer-contact">
-                <h3>聯絡我們</h3>
-                <p><i class="fas fa-envelope"></i> <a href="mailto:sphere889889@gmail.com">sphere889889@gmail.com</a></p>
-                <p><a href="https://henryhan168.github.io/LearnGardenMaster/support.html">支持我們</a></p>
+            <div class="hero-visual">
+                <div class="watch-showcase">
+                    <div class="phone-device"><div class="watch-screen active"><img src="shots/1.jpg" alt="想唱歌單 畫面 1" class="screen-image"></div><div class="watch-screen"><img src="shots/2.jpg" alt="想唱歌單 畫面 2" class="screen-image"></div><div class="watch-screen"><img src="shots/3.jpg" alt="想唱歌單 畫面 3" class="screen-image"></div><div class="watch-screen"><img src="shots/4.jpg" alt="想唱歌單 畫面 4" class="screen-image"></div><div class="watch-screen"><img src="shots/5.jpg" alt="想唱歌單 畫面 5" class="screen-image"></div></div>
+                    <div class="screen-indicators"><button class="indicator active" type="button" aria-label="畫面 1"></button><button class="indicator" type="button" aria-label="畫面 2"></button><button class="indicator" type="button" aria-label="畫面 3"></button><button class="indicator" type="button" aria-label="畫面 4"></button><button class="indicator" type="button" aria-label="畫面 5"></button></div>
+                </div>
             </div>
         </div>
+    </section>
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">為什麼用 想唱歌單</h2>
+                <p class="section-subtitle">去 KTV 或坐遊覽車時，打開就能翻自己的歌單。可以標今晚必唱、對唱和調性，也能整份匯出或匯入。</p>
+            </div>
+            <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-music"></i></div>
+                <h3 class="feature-title">記下每一首</h3>
+                <p class="feature-description">歌名、歌手、語言、要唱的 Key、備註。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-user-friends"></i></div>
+                <h3 class="feature-title">對唱也能標</h3>
+                <p class="feature-description">可選獨唱或男女對唱，首頁可以只看對唱。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-list-ol"></i></div>
+                <h3 class="feature-title">店家編號自己填</h3>
+                <p class="feature-description">錢櫃、好樂迪、音緣編號到店後自己填。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-file-export"></i></div>
+                <h3 class="feature-title">整份帶走</h3>
+                <p class="feature-description">歌單可以匯出，也可以再匯入。</p>
+            </div></div>
+        </div>
+    </section>
+    <section id="screenshots" class="screenshots">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">App Store 上的畫面</h2>
+                <p class="section-subtitle">下面這些是上架時的真實畫面。</p>
+            </div>
+            <div class="screenshots-grid">
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/1.jpg" alt="記下每一首" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>記下每一首</h4><p>歌名、歌手、語言、要唱的 Key、備註。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/2.jpg" alt="對唱也能標" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>對唱也能標</h4><p>可選獨唱或男女對唱，首頁可以只看對唱。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/3.jpg" alt="店家編號自己填" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>店家編號自己填</h4><p>錢櫃、好樂迪、音緣編號到店後自己填。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/4.jpg" alt="整份帶走" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>整份帶走</h4><p>歌單可以匯出，也可以再匯入。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/5.jpg" alt="想唱歌單 畫面" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>想唱歌單 畫面</h4><p>App Store 上架畫面</p></div>
+                </div>
+            </div></div>
+        </div>
+    </section>
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">價格</h2>
+                <p class="section-subtitle">一次買斷。店家編號是你自己填的，App 不連網抓曲庫。</p>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <div class="pricing-badge"><i class="fas fa-microphone"></i><span>想唱歌單</span></div>
+                    <h3 class="pricing-title">想唱歌單</h3>
+                    <div class="price">
+                        <span class="amount">NT$30</span>
+                        <span class="period">一次買斷</span>
+                    </div>
+                    <p class="pricing-description">一次買斷。店家編號是你自己填的，App 不連網抓曲庫。</p>
+                </div>
+                <div class="pricing-features"><div class="feature-item"><i class="fas fa-check"></i><span>記下每一首</span></div><div class="feature-item"><i class="fas fa-check"></i><span>對唱也能標</span></div><div class="feature-item"><i class="fas fa-check"></i><span>店家編號自己填</span></div><div class="feature-item"><i class="fas fa-check"></i><span>整份帶走</span></div></div>
+                <div class="pricing-cta">
+                    <a class="btn btn-primary btn-large" href="https://apps.apple.com/tw/app/id6808842536" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i>在 App Store 下載</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="privacy" class="privacy">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">隱私</h2>
+                <p class="section-subtitle">資料怎麼放，這裡先說清楚。</p>
+            </div>
+            <div class="privacy-grid">
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-music"></i></div>
+                <h3>歌單在這支手機</h3>
+                <p>歌名、歌手和備註存在 iPhone。</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-ban"></i></div>
+                <h3>不連網抓曲庫</h3>
+                <p>店家編號由你自己填。</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-user-secret"></i></div>
+                <h3>不上傳歌單</h3>
+                <p>不把清單傳到開發者的伺服器。</p>
+            </div></div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo"><i class="fas fa-microphone"></i><span>想唱歌單</span></div>
+                    <p>去 KTV 或坐遊覽車時，打開就能翻自己的歌單。可以標今晚必唱、對唱和調性，也能整份匯出或匯入。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>產品</h4>
+                    <a href="#features">功能特色</a>
+                    <a href="#screenshots">應用畫面</a>
+                    <a href="#pricing">價格</a>
+                </div>
+                <div class="footer-section">
+                    <h4>其他</h4>
+                    <a href="#privacy">隱私</a>
+                    <a href="feedback.html">用戶反饋</a>
+                    <a href="https://henryhan168.github.io/LearnGardenMaster">回到官網</a>
+                </div>
+                <div class="footer-section">
+                    <h4>下載</h4>
+                    <a class="download-link" href="https://apps.apple.com/tw/app/id6808842536" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> App Store</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>© 2026 想唱歌單</p></div>
+        </div>
     </footer>
-    <script src="../assets/script.js"></script>
-    </body></html>
+    <script src="../assets/showcase.js"></script>
+</body>
+</html>

@@ -4,72 +4,189 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PassMemo - 帳號記在自己的手機裡</title>
-    <link rel="stylesheet" href="../assets/style.css">
+    <link rel="stylesheet" href="../assets/showcase.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
-<body>
-
-    <header>
-        <nav class="navbar">
-            <div class="logo"><h1>PassMemo</h1></div>
-            <ul class="nav-links">
-                <li><a href="https://henryhan168.github.io/LearnGardenMaster">回到主頁</a></li><li><a href="index.html" class="active">PassMemo 首頁</a></li><li><a href="product.html">功能介紹</a></li><li><a href="feedback.html">用戶反饋</a></li><li><a href="privacy.html">隱私政策</a></li>
-            </ul>
-            <div class="hamburger"><i class="fas fa-bars"></i></div>
-        </nav>
-    </header>
-    
-    <main>
-        <section class="hero">
+<body style="--accent:#1e40af;--accent-dark:#1e3a8a;--accent-rgb:30, 64, 175">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon"><i class="fas fa-key"></i></div>
+                <span class="logo-text">PassMemo</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">功能特色</a>
+                <a href="#screenshots" class="nav-link">應用畫面</a>
+                <a href="#pricing" class="nav-link">價格</a>
+                <a href="#privacy" class="nav-link">隱私</a>
+                <a href="https://henryhan168.github.io/LearnGardenMaster" class="nav-link">回到官網</a>
+            </div>
+            <div class="nav-toggle" aria-label="選單"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-container">
             <div class="hero-content">
-                <h1>PassMemo</h1>
-                <h2>帳號記在自己的手機裡</h2>
-                <p>學校、遊戲、信箱的帳號可以記在 iPhone，打開要用 Face ID。資料在你的手機和你自己的 iCloud。</p>
-                <div class="app-buttons">
-                    <a href="https://apps.apple.com/app/id6804719593" class="app-btn apple" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> 在 App Store 下載</a>
-                    <a href="product.html" class="app-btn google">看功能介紹</a>
+                <div class="hero-badge"><i class="fab fa-apple"></i><span>帳號備忘</span></div>
+                <h1 class="hero-title">帳號記在自己的手機裡</h1>
+                <p class="hero-subtitle">學校、遊戲、信箱的帳號可以記在 iPhone，打開要用 Face ID。資料在你的手機和你自己的 iCloud。</p>
+                <div class="hero-stats"><div class="stat-item"><div class="stat-number">Face ID</div><div class="stat-label">打開先認人</div></div><div class="stat-item"><div class="stat-number">iCloud</div><div class="stat-label">只同步你自己的</div></div><div class="stat-item"><div class="stat-number">本機</div><div class="stat-label">開發者看不到</div></div></div>
+                <div class="hero-buttons">
+                    <a class="btn btn-primary" href="https://apps.apple.com/tw/app/id6804719593" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i>在 App Store 下載</a>
+                    <a class="btn btn-secondary" href="#screenshots"><i class="fas fa-images"></i>看 App 畫面</a>
                 </div>
             </div>
-            <div class="hero-image"><img src="images/1.png" alt="PassMemo 畫面"></div>
-        </section>
-        <section class="features">
-            <h2>核心功能</h2>
-            <div class="feature-cards"><div class="feature-card"><div class="icon"><i class="fas fa-user-lock"></i></div><h3>打開先認人</h3><p>用 Face ID 或手機密碼確認是你本人。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-search"></i></div><h3>找得到</h3><p>可搜尋名稱、帳號和備註，也能自己拖順序。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-star"></i></div><h3>常用釘起來</h3><p>我的最愛和顏色，用來分學校、遊戲或網站。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-cloud"></i></div><h3>換手機可對齊</h3><p>已登入 iCloud 時，會備份到你自己的 iCloud。</p></div></div>
-        </section>
-        <section class="app-preview"><h2>應用畫面</h2><div class="preview-gallery"><img src="images/1.png" alt="PassMemo 畫面 1">
-<img src="images/2.png" alt="PassMemo 畫面 2">
-<img src="images/3.png" alt="PassMemo 畫面 3"></div></section>
-        <section class="support-row">
-            <a href="https://henryhan168.github.io/LearnGardenMaster/support.html">支持我們</a>
-        </section>
-    </main>
-    
-    <footer>
-        <div class="footer-content">
-            <div class="footer-logo">
-                <h2>PassMemo</h2>
-                <p>© 2026 PassMemo</p>
-            </div>
-            <div class="footer-links">
-                <h3>快速連結</h3>
-                <ul>
-                    <li><a href="https://henryhan168.github.io/LearnGardenMaster">回到主頁</a></li>
-                    <li><a href="index.html">PassMemo 首頁</a></li>
-                    <li><a href="product.html">功能介紹</a></li>
-                    <li><a href="feedback.html">用戶反饋</a></li>
-                    <li><a href="privacy.html">隱私政策</a></li>
-                </ul>
-            </div>
-            <div class="footer-contact">
-                <h3>聯絡我們</h3>
-                <p><i class="fas fa-envelope"></i> <a href="mailto:sphere889889@gmail.com">sphere889889@gmail.com</a></p>
-                <p><a href="https://henryhan168.github.io/LearnGardenMaster/support.html">支持我們</a></p>
+            <div class="hero-visual">
+                <div class="watch-showcase">
+                    <div class="phone-device"><div class="watch-screen active"><img src="shots/1.jpg" alt="PassMemo 畫面 1" class="screen-image"></div><div class="watch-screen"><img src="shots/2.jpg" alt="PassMemo 畫面 2" class="screen-image"></div><div class="watch-screen"><img src="shots/3.jpg" alt="PassMemo 畫面 3" class="screen-image"></div><div class="watch-screen"><img src="shots/4.jpg" alt="PassMemo 畫面 4" class="screen-image"></div><div class="watch-screen"><img src="shots/5.jpg" alt="PassMemo 畫面 5" class="screen-image"></div></div>
+                    <div class="screen-indicators"><button class="indicator active" type="button" aria-label="畫面 1"></button><button class="indicator" type="button" aria-label="畫面 2"></button><button class="indicator" type="button" aria-label="畫面 3"></button><button class="indicator" type="button" aria-label="畫面 4"></button><button class="indicator" type="button" aria-label="畫面 5"></button></div>
+                </div>
             </div>
         </div>
+    </section>
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">為什麼用 PassMemo</h2>
+                <p class="section-subtitle">學校、遊戲、信箱的帳號可以記在 iPhone，打開要用 Face ID。資料在你的手機和你自己的 iCloud。</p>
+            </div>
+            <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-user-lock"></i></div>
+                <h3 class="feature-title">打開先認人</h3>
+                <p class="feature-description">用 Face ID 或手機密碼確認是你本人。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-search"></i></div>
+                <h3 class="feature-title">找得到</h3>
+                <p class="feature-description">可搜尋名稱、帳號和備註，也能自己排順序。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-star"></i></div>
+                <h3 class="feature-title">常用釘起來</h3>
+                <p class="feature-description">我的最愛和顏色，用來分學校、遊戲或網站。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-cloud"></i></div>
+                <h3 class="feature-title">換手機可對齊</h3>
+                <p class="feature-description">已登入 iCloud 時，會備份到你自己的 iCloud。</p>
+            </div></div>
+        </div>
+    </section>
+    <section id="screenshots" class="screenshots">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">App Store 上的畫面</h2>
+                <p class="section-subtitle">下面這些是上架時的真實畫面。</p>
+            </div>
+            <div class="screenshots-grid">
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/1.jpg" alt="打開先認人" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>打開先認人</h4><p>用 Face ID 或手機密碼確認是你本人。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/2.jpg" alt="找得到" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>找得到</h4><p>可搜尋名稱、帳號和備註，也能自己排順序。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/3.jpg" alt="常用釘起來" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>常用釘起來</h4><p>我的最愛和顏色，用來分學校、遊戲或網站。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/4.jpg" alt="換手機可對齊" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>換手機可對齊</h4><p>已登入 iCloud 時，會備份到你自己的 iCloud。</p></div>
+                </div>
+            </div>
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/5.jpg" alt="PassMemo 畫面" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>PassMemo 畫面</h4><p>App Store 上架畫面</p></div>
+                </div>
+            </div></div>
+        </div>
+    </section>
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">價格</h2>
+                <p class="section-subtitle">一次買斷。銀行帳戶仍建議用 iPhone 內建密碼。</p>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <div class="pricing-badge"><i class="fas fa-key"></i><span>PassMemo</span></div>
+                    <h3 class="pricing-title">PassMemo</h3>
+                    <div class="price">
+                        <span class="amount">NT$30</span>
+                        <span class="period">一次買斷</span>
+                    </div>
+                    <p class="pricing-description">一次買斷。銀行帳戶仍建議用 iPhone 內建密碼。</p>
+                </div>
+                <div class="pricing-features"><div class="feature-item"><i class="fas fa-check"></i><span>打開先認人</span></div><div class="feature-item"><i class="fas fa-check"></i><span>找得到</span></div><div class="feature-item"><i class="fas fa-check"></i><span>常用釘起來</span></div><div class="feature-item"><i class="fas fa-check"></i><span>換手機可對齊</span></div></div>
+                <div class="pricing-cta">
+                    <a class="btn btn-primary btn-large" href="https://apps.apple.com/tw/app/id6804719593" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i>在 App Store 下載</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="privacy" class="privacy">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">隱私</h2>
+                <p class="section-subtitle">資料怎麼放，這裡先說清楚。</p>
+            </div>
+            <div class="privacy-grid">
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-key"></i></div>
+                <h3>密碼在你這裡</h3>
+                <p>開發者讀不到你的密碼。</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-cloud"></i></div>
+                <h3>同步的是你的 iCloud</h3>
+                <p>不是上傳到開發者的伺服器。</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-user-lock"></i></div>
+                <h3>打開要本人</h3>
+                <p>會先用 Face ID 或手機密碼確認。</p>
+            </div></div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo"><i class="fas fa-key"></i><span>PassMemo</span></div>
+                    <p>學校、遊戲、信箱的帳號可以記在 iPhone，打開要用 Face ID。資料在你的手機和你自己的 iCloud。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>產品</h4>
+                    <a href="#features">功能特色</a>
+                    <a href="#screenshots">應用畫面</a>
+                    <a href="#pricing">價格</a>
+                </div>
+                <div class="footer-section">
+                    <h4>其他</h4>
+                    <a href="#privacy">隱私</a>
+                    <a href="feedback.html">用戶反饋</a>
+                    <a href="https://henryhan168.github.io/LearnGardenMaster">回到官網</a>
+                </div>
+                <div class="footer-section">
+                    <h4>下載</h4>
+                    <a class="download-link" href="https://apps.apple.com/tw/app/id6804719593" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> App Store</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>© 2026 PassMemo</p></div>
+        </div>
     </footer>
-    <script src="../assets/script.js"></script>
-    </body></html>
+    <script src="../assets/showcase.js"></script>
+</body>
+</html>

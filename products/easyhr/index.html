@@ -4,72 +4,165 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>easyHR - 睡覺時也看著心率</title>
-    <link rel="stylesheet" href="../assets/style.css">
+    <link rel="stylesheet" href="../assets/showcase.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
-<body>
-
-    <header>
-        <nav class="navbar">
-            <div class="logo"><h1>easyHR</h1></div>
-            <ul class="nav-links">
-                <li><a href="https://henryhan168.github.io/LearnGardenMaster">回到主頁</a></li><li><a href="index.html" class="active">easyHR 首頁</a></li><li><a href="product.html">功能介紹</a></li><li><a href="feedback.html">用戶反饋</a></li><li><a href="privacy.html">隱私政策</a></li>
-            </ul>
-            <div class="hamburger"><i class="fas fa-bars"></i></div>
-        </nav>
-    </header>
-    
-    <main>
-        <section class="hero">
+<body style="--accent:#dc2626;--accent-dark:#b91c1c;--accent-rgb:220, 38, 38">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <div class="logo-icon"><i class="fas fa-bed"></i></div>
+                <span class="logo-text">easyHR</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">功能特色</a>
+                <a href="#screenshots" class="nav-link">應用畫面</a>
+                <a href="#pricing" class="nav-link">價格</a>
+                <a href="#privacy" class="nav-link">隱私</a>
+                <a href="https://henryhan168.github.io/LearnGardenMaster" class="nav-link">回到官網</a>
+            </div>
+            <div class="nav-toggle" aria-label="選單"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-container">
             <div class="hero-content">
-                <h1>easyHR</h1>
-                <h2>睡覺時也看著心率</h2>
-                <p>給家人和日常用的 Apple Watch 心率監測。過高或過低，手錶會震，iPhone 也會通知，還能做成 PDF。這不是醫療診斷。</p>
-                <div class="app-buttons">
-                    <a href="https://apps.apple.com/app/id6802497480" class="app-btn apple" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> 在 App Store 下載</a>
-                    <a href="product.html" class="app-btn google">看功能介紹</a>
+                <div class="hero-badge"><i class="fab fa-apple"></i><span>睡眠心率</span></div>
+                <h1 class="hero-title">睡覺時也看著心率</h1>
+                <p class="hero-subtitle">給家人和日常用的 Apple Watch 心率監測。過高或過低，手錶會震，iPhone 也會通知，還能做成 PDF。這不是醫療診斷。</p>
+                <div class="hero-stats"><div class="stat-item"><div class="stat-number">睡眠</div><div class="stat-label">戴著也能測</div></div><div class="stat-item"><div class="stat-number">提醒</div><div class="stat-label">過高或過低</div></div><div class="stat-item"><div class="stat-number">PDF</div><div class="stat-label">傳給家人</div></div></div>
+                <div class="hero-buttons">
+                    <a class="btn btn-primary" href="https://apps.apple.com/tw/app/id6802497480" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i>在 App Store 下載</a>
+                    <a class="btn btn-secondary" href="#screenshots"><i class="fas fa-images"></i>看 App 畫面</a>
                 </div>
             </div>
-            <div class="hero-image"><img src="images/1.png" alt="easyHR 畫面"></div>
-        </section>
-        <section class="features">
-            <h2>核心功能</h2>
-            <div class="feature-cards"><div class="feature-card"><div class="icon"><i class="fas fa-bed"></i></div><h3>可以戴著睡</h3><p>按一下開始長時間監測，重點是晚上安不安心。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-palette"></i></div><h3>顏色看高低</h3><p>過低、偏低、正常、偏高、過高，用顏色分開。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-bell"></i></div><h3>過高過低會叫</h3><p>手錶會震，iPhone 也會跳出時間和當時心率。</p></div>
-<div class="feature-card"><div class="icon"><i class="fas fa-file-pdf"></i></div><h3>做成 PDF 給家人</h3><p>一整晚可以整理成報告傳給家人看。</p></div></div>
-        </section>
-        <section class="app-preview"><h2>應用畫面</h2><div class="preview-gallery"><img src="images/1.png" alt="easyHR 畫面 1">
-<img src="images/2.png" alt="easyHR 畫面 2">
-<img src="images/3.png" alt="easyHR 畫面 3"></div></section>
-        <section class="support-row">
-            <a href="https://henryhan168.github.io/LearnGardenMaster/support.html">支持我們</a>
-        </section>
-    </main>
-    
-    <footer>
-        <div class="footer-content">
-            <div class="footer-logo">
-                <h2>easyHR</h2>
-                <p>© 2026 easyHR</p>
-            </div>
-            <div class="footer-links">
-                <h3>快速連結</h3>
-                <ul>
-                    <li><a href="https://henryhan168.github.io/LearnGardenMaster">回到主頁</a></li>
-                    <li><a href="index.html">easyHR 首頁</a></li>
-                    <li><a href="product.html">功能介紹</a></li>
-                    <li><a href="feedback.html">用戶反饋</a></li>
-                    <li><a href="privacy.html">隱私政策</a></li>
-                </ul>
-            </div>
-            <div class="footer-contact">
-                <h3>聯絡我們</h3>
-                <p><i class="fas fa-envelope"></i> <a href="mailto:sphere889889@gmail.com">sphere889889@gmail.com</a></p>
-                <p><a href="https://henryhan168.github.io/LearnGardenMaster/support.html">支持我們</a></p>
+            <div class="hero-visual">
+                <div class="watch-showcase">
+                    <div class="phone-device"><div class="watch-screen active"><img src="shots/1.jpg" alt="easyHR 畫面 1" class="screen-image"></div></div>
+                    <div class="screen-indicators"><button class="indicator active" type="button" aria-label="畫面 1"></button></div>
+                </div>
             </div>
         </div>
+    </section>
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">為什麼用 easyHR</h2>
+                <p class="section-subtitle">給家人和日常用的 Apple Watch 心率監測。過高或過低，手錶會震，iPhone 也會通知，還能做成 PDF。這不是醫療診斷。</p>
+            </div>
+            <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-bed"></i></div>
+                <h3 class="feature-title">可以戴著睡</h3>
+                <p class="feature-description">按一下開始長時間監測，重點是晚上安不安心。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-palette"></i></div>
+                <h3 class="feature-title">顏色看高低</h3>
+                <p class="feature-description">過低、偏低、正常、偏高、過高，用顏色分開。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-bell"></i></div>
+                <h3 class="feature-title">過高過低會叫</h3>
+                <p class="feature-description">手錶會震，iPhone 也會跳出時間和當時心率。</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-file-pdf"></i></div>
+                <h3 class="feature-title">做成 PDF 給家人</h3>
+                <p class="feature-description">一整晚可以整理成報告傳給家人看。</p>
+            </div></div>
+        </div>
+    </section>
+    <section id="screenshots" class="screenshots">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">App Store 上的畫面</h2>
+                <p class="section-subtitle">下面這些是上架時的真實畫面。</p>
+            </div>
+            <div class="screenshots-grid">
+            <div class="screenshot-item">
+                <div class="screenshot-card">
+                    <img src="shots/1.jpg" alt="可以戴著睡" class="screenshot-image">
+                    <div class="screenshot-overlay"><h4>可以戴著睡</h4><p>按一下開始長時間監測，重點是晚上安不安心。</p></div>
+                </div>
+            </div></div>
+        </div>
+    </section>
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">價格</h2>
+                <p class="section-subtitle">一次買斷。僅供日常參考，不能取代醫生。</p>
+            </div>
+            <div class="pricing-card">
+                <div class="pricing-header">
+                    <div class="pricing-badge"><i class="fas fa-bed"></i><span>easyHR</span></div>
+                    <h3 class="pricing-title">easyHR</h3>
+                    <div class="price">
+                        <span class="amount">NT$90</span>
+                        <span class="period">一次買斷</span>
+                    </div>
+                    <p class="pricing-description">一次買斷。僅供日常參考，不能取代醫生。</p>
+                </div>
+                <div class="pricing-features"><div class="feature-item"><i class="fas fa-check"></i><span>可以戴著睡</span></div><div class="feature-item"><i class="fas fa-check"></i><span>顏色看高低</span></div><div class="feature-item"><i class="fas fa-check"></i><span>過高過低會叫</span></div><div class="feature-item"><i class="fas fa-check"></i><span>做成 PDF 給家人</span></div></div>
+                <div class="pricing-cta">
+                    <a class="btn btn-primary btn-large" href="https://apps.apple.com/tw/app/id6802497480" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i>在 App Store 下載</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="privacy" class="privacy">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">隱私</h2>
+                <p class="section-subtitle">資料怎麼放，這裡先說清楚。</p>
+            </div>
+            <div class="privacy-grid">
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-heartbeat"></i></div>
+                <h3>心率留在自己的裝置</h3>
+                <p>資料在手錶和 iPhone，不上傳到開發者的伺服器。</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-user-shield"></i></div>
+                <h3>先問過才讀健康</h3>
+                <p>要使用健康資料時，系統會先請你允許。</p>
+            </div>
+            <div class="privacy-card">
+                <div class="privacy-icon"><i class="fas fa-heart"></i></div>
+                <h3>不是診斷</h3>
+                <p>只能當日常參考，不能取代醫師。</p>
+            </div></div>
+        </div>
+    </section>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo"><i class="fas fa-bed"></i><span>easyHR</span></div>
+                    <p>給家人和日常用的 Apple Watch 心率監測。過高或過低，手錶會震，iPhone 也會通知，還能做成 PDF。這不是醫療診斷。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>產品</h4>
+                    <a href="#features">功能特色</a>
+                    <a href="#screenshots">應用畫面</a>
+                    <a href="#pricing">價格</a>
+                </div>
+                <div class="footer-section">
+                    <h4>其他</h4>
+                    <a href="#privacy">隱私</a>
+                    <a href="feedback.html">用戶反饋</a>
+                    <a href="https://henryhan168.github.io/LearnGardenMaster">回到官網</a>
+                </div>
+                <div class="footer-section">
+                    <h4>下載</h4>
+                    <a class="download-link" href="https://apps.apple.com/tw/app/id6802497480" target="_blank" rel="noopener noreferrer"><i class="fab fa-apple"></i> App Store</a>
+                </div>
+            </div>
+            <div class="footer-bottom"><p>© 2026 easyHR</p></div>
+        </div>
     </footer>
-    <script src="../assets/script.js"></script>
-    </body></html>
+    <script src="../assets/showcase.js"></script>
+</body>
+</html>
